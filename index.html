@@ -561,7 +561,6 @@
               <th>.dev</th>
               <th>.co</th>
               <th>.com</th>
-              <th>Open Rename</th>
             </tr>
           </thead>
           <tbody id="overviewBody"></tbody>
@@ -593,20 +592,20 @@
         dev: { label: "Available", cls: "badge-green" },
         co:  { label: "Available", cls: "badge-green" },
         com: { label: "For Sale", cls: "badge-amber" },
-        rename: { name: "Devploy", domain: "devploy.io", extraDomain: "dev-ploy.com", isAltDomain: true, note: "devploy.co avoids repeating 'dev' — .io and dev-ploy.com are also open." },
+        extraDomains: ["devploy.io", "dev-ploy.com"],
         pro: "Simple, catchy, immediately clear what we do; devploy.co & devploy.io are open today.",
         con: "devploy.com is listed on Afternic; first time on a call you may clarify 'deploy with a V'."
       },
       {
-        name: "Paragon",
+        name: "Paragonal",
         primary: true,
-        meaning: "Model of excellence, highest standard.",
-        dev: { label: "Taken", cls: "badge-amber" },
-        co:  { label: "Taken", cls: "badge-amber" },
+        meaning: "From Paragon (model of excellence) — real English word; paragon domains are taken.",
+        dev: { label: "Available", cls: "badge-green" },
+        co:  { label: "Available", cls: "badge-green" },
         com: { label: "Taken", cls: "badge-red" },
-        rename: { name: "Paragonal", domain: "paragonal.dev", extraDomain: "paragonal.co", note: "Real English word ('of the highest standard') — open on .dev and .co." },
+        extraDomains: [],
         pro: "Real word that keeps the weight and quality of Paragon without colliding with Paragon's trademarks.",
-        con: "9 letters (3 syllables) and paragonal.com is taken."
+        con: "9 letters (3 syllables) and paragonal.com is taken (registered since 2001)."
       },
       {
         name: "Parser",
@@ -615,19 +614,19 @@
         dev: { label: "Available", cls: "badge-green" },
         co:  { label: "Taken", cls: "badge-red" },
         com: { label: "Taken", cls: "badge-red" },
-        rename: null,
+        extraDomains: [],
         pro: "Real 6-letter word, super clean and easy to remember.",
         con: "Check registrar price for premium tier; can sound slightly tool-specific to non-tech clients."
       },
       {
-        name: "Lintel",
+        name: "Lintell",
         primary: true,
-        meaning: "Horizontal beam that carries the weight above a span.",
-        dev: { label: "Taken", cls: "badge-amber" },
+        meaning: "From Lintel (load-bearing beam) + extra L — lintel.dev & .com are taken (lintel.co is free).",
+        dev: { label: "Available", cls: "badge-green" },
         co:  { label: "Available", cls: "badge-green" },
         com: { label: "Taken", cls: "badge-amber" },
-        rename: { name: "Lintell", domain: "lintell.dev", extraDomain: "lintell.co", note: "lintel.co is open as-is, and Lintell (extra L, like Pupill) is open on .dev and .co." },
-        pro: "Strong architectural metaphor; both lintel.co and lintell.dev are available today.",
+        extraDomains: ["lintel.co"],
+        pro: "Strong architectural metaphor; lintell.dev, lintell.co, and lintel.co are all available today.",
         con: "With Lintell, you occasionally mention the double L when spelling out emails."
       },
       {
@@ -637,7 +636,7 @@
         dev: { label: "Available", cls: "badge-green" },
         co:  { label: "Available", cls: "badge-green" },
         com: { label: "Taken", cls: "badge-red" },
-        rename: null,
+        extraDomains: [],
         pro: "Clear meaning; both kodewise.dev and kodewise.co are available.",
         con: "Have to say 'Codewise with a K' on calls; codewise.com is taken."
       },
@@ -648,40 +647,40 @@
         dev: { label: "Available", cls: "badge-green" },
         co:  { label: "Available", cls: "badge-green" },
         com: { label: "Taken", cls: "badge-amber" },
-        rename: null,
+        extraDomains: [],
         pro: "6 letters, clever double meaning, open on both .dev and .co.",
         con: "taktal.com is taken."
       },
       {
-        name: "Precept",
+        name: "Preceptal",
         primary: false,
-        meaning: "A guiding rule or principle.",
-        dev: { label: "Taken", cls: "badge-amber" },
-        co:  { label: "Taken", cls: "badge-amber" },
-        com: { label: "Taken", cls: "badge-amber" },
-        rename: { name: "Preceptal", domain: "preceptal.dev", extraDomain: "preceptal.com", thirdDomain: "preceptal.co", note: "All three — .dev, .com, and .co — are open right now." },
+        meaning: "From Precept (guiding rule or principle) — precept domains are taken.",
+        dev: { label: "Available", cls: "badge-green" },
+        co:  { label: "Available", cls: "badge-green" },
+        com: { label: "Available", cls: "badge-green" },
+        extraDomains: [],
         pro: "Screams quality and discipline; .com, .dev, and .co are all available today.",
         con: "9 letters — slightly longer than 6-letter picks."
       },
       {
-        name: "Norm",
+        name: "Norme",
         primary: false,
-        meaning: "The standard, the baseline.",
-        dev: { label: "Taken", cls: "badge-amber" },
-        co:  { label: "Taken", cls: "badge-amber" },
+        meaning: "French for standard — norm & norma domains are taken.",
+        dev: { label: "Available", cls: "badge-green" },
+        co:  { label: "Available", cls: "badge-green" },
         com: { label: "Taken", cls: "badge-red" },
-        rename: { name: "Norme", domain: "norme.dev", extraDomain: "norme.co", note: "French for 'standard' — open on both .dev and .co." },
+        extraDomains: [],
         pro: "Short, clean 5-letter European rename that keeps the exact meaning.",
         con: "Silent trailing 'e' can need a quick clarification on English phone calls."
       },
       {
-        name: "Artifex",
+        name: "Artifix",
         primary: false,
-        meaning: "Latin for master craftsman / builder.",
-        dev: { label: "Taken", cls: "badge-red" },
+        meaning: "From Artifex (Latin: master craftsman) + Fix — artifex domains are taken.",
+        dev: { label: "Available", cls: "badge-green" },
         co:  { label: "Taken", cls: "badge-red" },
         com: { label: "Taken", cls: "badge-red" },
-        rename: { name: "Artifix", domain: "artifix.dev", note: "Sharp twist on Artifex + Fix (building and solving) — open on .dev." },
+        extraDomains: [],
         pro: "Keeps the punchy Artifex sound with a clever double meaning; avoids Artifex Software.",
         con: "artifix.com and artifix.co are taken."
       }
@@ -710,24 +709,12 @@
     }
 
     document.getElementById("coverPills").innerHTML = names
-      .map((item) => {
-        const label = item.rename ? item.rename.name : item.name;
-        return `<span class="cover-pill${item.primary ? " is-primary" : ""}">${label}</span>`;
-      })
+      .map((item) => `<span class="cover-pill${item.primary ? " is-primary" : ""}">${item.name}</span>`)
       .join("");
 
     document.getElementById("overviewBody").innerHTML = names
       .map((item) => {
         const slug = item.name.toLowerCase();
-        const renameCell = item.rename
-          ? `<div style="display:flex; gap:6px; flex-wrap:wrap;">
-              ${item.rename.taken
-                ? `<span class="badge badge-amber">${item.rename.domain} (Taken)</span>`
-                : `<a class="badge badge-green" href="${buyUrl(item.rename.domain)}" target="_blank" rel="noopener noreferrer" title="Register ${item.rename.domain}">${item.rename.domain} ↗</a>`}
-              ${item.rename.extraDomain ? `<a class="badge badge-green" href="${buyUrl(item.rename.extraDomain)}" target="_blank" rel="noopener noreferrer" title="Register ${item.rename.extraDomain}">${item.rename.extraDomain} ↗</a>` : ""}
-              ${item.rename.thirdDomain ? `<a class="badge badge-green" href="${buyUrl(item.rename.thirdDomain)}" target="_blank" rel="noopener noreferrer" title="Register ${item.rename.thirdDomain}">${item.rename.thirdDomain} ↗</a>` : ""}
-            </div>`
-          : `<span style="color:var(--ink-muted); font-size:12.5px;">—</span>`;
         return `
         <tr>
           <td class="name-cell">${item.name}</td>
@@ -735,7 +722,6 @@
           <td>${renderBadge(slug + ".dev", item.dev)}</td>
           <td>${renderBadge(slug + ".co", item.co)}</td>
           <td>${renderBadge(slug + ".com", item.com)}</td>
-          <td>${renameCell}</td>
         </tr>`;
       })
       .join("");
@@ -743,44 +729,26 @@
     document.getElementById("candidateSlides").innerHTML = names
       .map((item, idx) => {
         const slug = item.name.toLowerCase();
-        const displayName = item.rename ? item.rename.name : item.name;
-        const baseNote = item.rename && !item.rename.isAltDomain ? `<span class="cand-base-note">from ${item.name}</span>` : "";
-        const renameRow = item.rename
-          ? `<div class="domain-row">
-              <span>${item.rename.domain}</span>
-              ${item.rename.taken
-                ? `<span class="badge badge-amber">Taken</span>`
-                : `<a class="badge badge-green" href="${buyUrl(item.rename.domain)}" target="_blank" rel="noopener noreferrer">Available ↗</a>`}
-            </div>` +
-            (item.rename.extraDomain
-              ? `<div class="domain-row">
-                  <span>${item.rename.extraDomain}</span>
-                  <a class="badge badge-green" href="${buyUrl(item.rename.extraDomain)}" target="_blank" rel="noopener noreferrer">Available ↗</a>
-                </div>`
-              : "") +
-            (item.rename.thirdDomain
-              ? `<div class="domain-row">
-                  <span>${item.rename.thirdDomain}</span>
-                  <a class="badge badge-green" href="${buyUrl(item.rename.thirdDomain)}" target="_blank" rel="noopener noreferrer">Available ↗</a>
-                </div>`
-              : "")
-          : "";
+        const extraRows = (item.extraDomains || [])
+          .map(
+            (d) => `<div class="domain-row">
+              <span>${d}</span>
+              <a class="badge badge-green" href="${buyUrl(d)}" target="_blank" rel="noopener noreferrer">Available ↗</a>
+            </div>`
+          )
+          .join("");
 
         return `
       <section class="slide">
         <div class="candidate-grid">
           <div class="cand-left">
             <div>
-              <div class="cand-title-row">
-                <h2 class="cand-wordmark">${displayName}</h2>
-                ${baseNote}
-              </div>
-              <p class="cand-tagline">${item.meaning}${item.rename ? " " + item.rename.note : ""}</p>
+              <h2 class="cand-wordmark">${item.name}</h2>
+              <p class="cand-tagline">${item.meaning}</p>
             </div>
 
             <div class="info-box">
               <div class="info-box-label">Domains</div>
-              ${renameRow}
               <div class="domain-row">
                 <span>${slug}.dev</span>
                 ${renderBadge(slug + ".dev", item.dev)}
@@ -793,6 +761,7 @@
                 <span>${slug}.com</span>
                 ${renderBadge(slug + ".com", item.com)}
               </div>
+              ${extraRows}
             </div>
 
             <div class="info-box">
@@ -805,7 +774,7 @@
           </div>
 
           <div class="preview-wrap">
-            <div class="preview-label">How ${displayName} would look on the website</div>
+            <div class="preview-label">How ${item.name} would look on the website</div>
             <div class="preview-card">
               <div class="mock-page">
               <div class="mock-header">
@@ -815,13 +784,13 @@
                   <span class="mock-pill">Delivery</span>
                   <span class="mock-pill">Team</span>
                 </div>
-                <div class="mock-wordmark">${displayName.toUpperCase()}</div>
+                <div class="mock-wordmark">${item.name.toUpperCase()}</div>
                 <div class="mock-cta-sm">Start a project</div>
               </div>
 
               <div class="mock-hero-copy">
                 <strong>Software engineering from Kosovo that ships in weeks, not months.</strong>
-                <span class="brand-inline">${displayName}</span> builds production-ready MVPs and dedicated EU-timezone squads — transparent pricing, Friday demos, and code you own from commit one.
+                <span class="brand-inline">${item.name}</span> builds production-ready MVPs and dedicated EU-timezone squads — transparent pricing, Friday demos, and code you own from commit one.
               </div>
 
               <div class="mock-actions-row">

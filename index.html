@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Potential names to replace Sharp Minds</title>
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    @page {
+      size: 1440px 900px;
+      margin: 0;
+    }
+
+    :root {
+      --ground: #faf9f5;
+      --white: #ffffff;
+      --wash: #f2f1ec;
+      --line: #e4e3dc;
+      --ink: #131316;
+      --ink-soft: #44444d;
+      --ink-muted: #76767f;
+      --green-bg: #e7f6ee;
+      --green-ink: #146c43;
+      --amber-bg: #fbf3e4;
+      --amber-ink: #8a5308;
+      --red-bg: #fdecec;
+      --red-ink: #a62626;
+      --sans: "General Sans", ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif;
+      --mono: "Geist Mono", ui-monospace, Menlo, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    body {
+      background: var(--ground);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .slide {
+      width: 100%;
+      max-width: 1280px;
+      min-height: 100vh;
+      margin: 0 auto;
+      padding: clamp(28px, 5vw, 64px) clamp(20px, 5vw, 68px) 40px;
+      background: var(--ground);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      page-break-after: always;
+      break-after: page;
+      position: relative;
+    }
+
+    .slide:last-of-type {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    @media print {
+      .deck-nav {
+        display: none !important;
+      }
+      .slide {
+        max-width: 1440px;
+        height: 900px;
+        min-height: 900px;
+        padding: 56px 68px 40px;
+      }
+    }
+
+    .mono {
+      font-family: var(--mono);
+    }
+
+    .slide-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      padding-top: 14px;
+      margin-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+
+    /* Cover Slide */
+    .cover-main {
+      margin: auto 0;
+      max-width: 980px;
+    }
+
+    .cover-title {
+      font-size: clamp(40px, 6vw, 72px);
+      font-weight: 600;
+      line-height: 1.05;
+      letter-spacing: -0.045em;
+      color: var(--ink);
+    }
+
+    .cover-pills {
+      margin-top: 32px;
+      display: flex;
+      gap: 9px;
+      flex-wrap: wrap;
+    }
+
+    .cover-pill {
+      padding: 9px 17px;
+      border-radius: 999px;
+      background: var(--wash);
+      font-size: 14.5px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .cover-pill.is-primary {
+      background: var(--ink);
+      color: var(--white);
+    }
+
+    /* Overview Table Slide */
+    .matrix-wrap {
+      margin: auto 0;
+      width: 100%;
+    }
+
+    .matrix-title {
+      font-size: clamp(28px, 3.6vw, 40px);
+      font-weight: 600;
+      letter-spacing: -0.04em;
+      margin-bottom: 20px;
+    }
+
+    .table-scroll {
+      width: 100%;
+      overflow-x: auto;
+      background: var(--white);
+      border-radius: 18px;
+      border: 1px solid var(--line);
+    }
+
+    .matrix-table {
+      width: 100%;
+      min-width: 760px;
+      border-collapse: collapse;
+    }
+
+    .matrix-table th {
+      text-align: left;
+      padding: 12px 16px;
+      font-family: var(--mono);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      background: var(--wash);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .matrix-table td {
+      padding: 12px 16px;
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      border-bottom: 1px solid var(--line);
+      vertical-align: middle;
+    }
+
+    .matrix-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .name-cell {
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    .alt-arrow {
+      color: var(--ink-muted);
+      font-weight: 400;
+      margin: 0 4px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 500;
+      white-space: nowrap;
+      text-decoration: none;
+    }
+
+    a.badge {
+      cursor: pointer;
+      transition: transform 0.12s ease, filter 0.12s ease;
+    }
+
+    a.badge:hover {
+      filter: brightness(0.94);
+      transform: translateY(-1px);
+    }
+
+    .badge-green { background: var(--green-bg); color: var(--green-ink); }
+    .badge-amber { background: var(--amber-bg); color: var(--amber-ink); }
+    .badge-red   { background: var(--red-bg);   color: var(--red-ink); }
+
+    /* Candidate Detail Slide */
+    .candidate-grid {
+      display: grid;
+      grid-template-columns: minmax(290px, 385px) minmax(0, 1fr);
+      gap: clamp(24px, 4vw, 44px);
+      align-items: center;
+      margin: auto 0;
+    }
+
+    @media (max-width: 960px) {
+      .candidate-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .cand-left {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .cand-title-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .cand-wordmark {
+      font-size: clamp(38px, 4.5vw, 54px);
+      font-weight: 600;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    .cand-base-note {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .cand-tagline {
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--ink-soft);
+      margin-top: 10px;
+    }
+
+    .info-box {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 15px 18px;
+    }
+
+    .info-box-label {
+      font-family: var(--mono);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin-bottom: 9px;
+    }
+
+    .domain-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 0;
+      font-family: var(--mono);
+      font-size: 13px;
+      color: var(--ink);
+      border-top: 1px solid #f0efe9;
+    }
+
+    .domain-row:first-of-type {
+      border-top: none;
+      padding-top: 0;
+    }
+
+    .pros-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: var(--ink-soft);
+    }
+
+    .pros-list strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Simple, Clean Website Preview */
+    .preview-card {
+      background: var(--white);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 18px 48px rgba(19, 19, 22, 0.07);
+    }
+
+    .mock-page {
+      background: #faf9f5;
+      padding: clamp(18px, 2.5vw, 28px);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .mock-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #ecebe4;
+    }
+
+    .mock-nav {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 600px) {
+      .mock-nav {
+        display: none;
+      }
+    }
+
+    .mock-pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #f2f1ec;
+      font-size: 10.5px;
+      font-weight: 500;
+      color: #44444d;
+    }
+
+    .mock-wordmark {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #131316;
+    }
+
+    .mock-cta-sm {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #131316;
+      color: #ffffff;
+      font-size: 10.5px;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .mock-hero-copy {
+      font-size: clamp(16px, 2vw, 20px);
+      line-height: 1.32;
+      letter-spacing: -0.025em;
+      color: #5a5a64;
+      font-weight: 400;
+    }
+
+    .mock-hero-copy strong,
+    .mock-hero-copy .brand-inline {
+      color: #131316;
+      font-weight: 600;
+    }
+
+    .mock-actions-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .mock-btns {
+      display: flex;
+      gap: 8px;
+    }
+
+    .mock-btn-primary {
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: #131316;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 500;
+    }
+
+    .mock-btn-secondary {
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid #e4e3dc;
+      color: #131316;
+      font-size: 11px;
+      font-weight: 500;
+    }
+
+    .mock-metrics {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .mock-chip {
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: #f2f1ec;
+      font-size: 10px;
+      color: #44444d;
+    }
+
+    .mock-chip strong {
+      color: #131316;
+      font-weight: 600;
+    }
+
+    .mock-portal {
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      height: 220px;
+      background: #c9dff0;
+    }
+
+    .mock-portal img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .mock-portal::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(19, 19, 22, 0.1) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(19, 19, 22, 0.1) 1px, transparent 1px);
+      background-size: 54px 50px;
+      pointer-events: none;
+    }
+
+    /* Floating Screen Navigation (Hidden in Print/PDF) */
+    .deck-nav {
+      position: fixed;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(19, 19, 22, 0.9);
+      backdrop-filter: blur(10px);
+      color: #ffffff;
+      padding: 7px 12px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--mono);
+      font-size: 11px;
+      z-index: 999;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.2);
+    }
+
+    .deck-nav button {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-family: var(--mono);
+      font-size: 11px;
+      cursor: pointer;
+    }
+
+    .deck-nav button:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- SLIDE 01 â€” COVER -->
+  <section class="slide">
+    <div class="cover-main">
+      <h1 class="cover-title">Potential names to replace Sharp Minds.</h1>
+      <div class="cover-pills" id="coverPills"></div>
+    </div>
+    <div class="slide-bottom">
+      <span id="coverNum">01 / 14</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 02 â€” ALL NAMES IN ONE TABLE -->
+  <section class="slide">
+    <div class="matrix-wrap">
+      <h2 class="matrix-title">Overview &amp; domain status.</h2>
+      <div class="table-scroll">
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Meaning</th>
+              <th>.dev</th>
+              <th>.com</th>
+              <th>Open Rename</th>
+            </tr>
+          </thead>
+          <tbody id="overviewBody"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="slide-bottom">
+      <span id="overviewNum">02 / 14</span>
+    </div>
+  </section>
+
+  <!-- CANDIDATE SLIDES -->
+  <div id="candidateSlides"></div>
+
+  <!-- FLOATING SCREEN NAV -->
+  <div class="deck-nav">
+    <button type="button" id="prevSlide">â† Prev</button>
+    <span id="navCounter">01 / 14</span>
+    <button type="button" id="nextSlide">Next â†’</button>
+    <button type="button" onclick="window.print()">PDF</button>
+  </div>
+
+  <script>
+    const names = [
+      {
+        name: "Taktal",
+        primary: true,
+        meaning: "Double meaning: Takt (steady rhythm) + sounds like Tactile (real, hands-on software).",
+        dev: { label: "Available", cls: "badge-green" },
+        com: { label: "Taken", cls: "badge-amber" },
+        rename: null,
+        pro: "6 letters, clever double meaning, sounds natural in EU and US.",
+        con: ".com is taken."
+      },
+      {
+        name: "Parser",
+        primary: true,
+        meaning: "Software term â€” turning messy input into clean structure.",
+        dev: { label: "Available", cls: "badge-green" },
+        com: { label: "Taken", cls: "badge-red" },
+        rename: null,
+        pro: "Real 6-letter word, super clean and easy to remember.",
+        con: "Check registrar price for premium tier; can sound slightly tool-specific to non-tech clients."
+      },
+      {
+        name: "Devploy",
+        primary: true,
+        meaning: "Dev + Deploy â€” teams that build and ship fast.",
+        dev: { label: "Available", cls: "badge-green" },
+        com: { label: "For Sale", cls: "badge-amber" },
+        rename: { name: "Devploy", domain: "devploy.co", extraDomain: "devploy.io", thirdDomain: "dev-ploy.com", isAltDomain: true, note: "Avoids repeating 'dev' on .dev â€” .co, .io, .eu, and dev-ploy.com are all open." },
+        pro: "Simple, catchy, immediately clear what we do; devploy.co & devploy.io are open today.",
+        con: "devploy.com is listed on Afternic."
+      },
+      {
+        name: "Kodewise",
+        primary: false,
+        meaning: "Code + Wise â€” smart engineering.",
+        dev: { label: "Available", cls: "badge-green" },
+        com: { label: "Taken", cls: "badge-red" },
+        rename: null,
+        pro: "Clear meaning, .dev is available.",
+        con: "Have to say 'Codewise with a K' on calls; codewise.com is taken."
+      },
+      {
+        name: "Lintel",
+        primary: true,
+        meaning: "Horizontal beam that carries the weight above a span.",
+        dev: { label: "Taken", cls: "badge-amber" },
+        com: { label: "Taken", cls: "badge-amber" },
+        rename: { name: "Lintell", domain: "lintell.dev", note: "Extra L (like Pupill) â€” same sound, .dev is free." },
+        pro: "Strong architectural metaphor; lintell.dev is open today.",
+        con: "Original lintel.dev is taken; double L needs a quick mention when spelling."
+      },
+      {
+        name: "Precept",
+        primary: true,
+        meaning: "A guiding rule or principle.",
+        dev: { label: "Taken", cls: "badge-amber" },
+        com: { label: "Taken", cls: "badge-amber" },
+        rename: { name: "Preceptal", domain: "preceptal.dev", extraDomain: "preceptal.com", note: "Both preceptal.com and preceptal.dev are open right now." },
+        pro: "Screams quality and discipline; both .com and .dev are available today.",
+        con: "9 letters â€” slightly longer than 6-letter picks like Taktal."
+      },
+      {
+        name: "Norm",
+        primary: false,
+        meaning: "The standard, the baseline.",
+        dev: { label: "Taken", cls: "badge-amber" },
+        com: { label: "Taken", cls: "badge-red" },
+        rename: { name: "Norme", domain: "norme.dev", note: "French for 'standard' (norma.dev is also taken)." },
+        pro: "Short, clean 5-letter European rename that keeps the exact meaning.",
+        con: "Both norm.dev and norma.dev are taken."
+      },
+      {
+        name: "Artifex",
+        primary: false,
+        meaning: "Latin for master craftsman / builder.",
+        dev: { label: "Taken", cls: "badge-red" },
+        com: { label: "Taken", cls: "badge-red" },
+        rename: { name: "Artifix", domain: "artifix.dev", note: "Sharp twist on Artifex + Fix (building and solving) â€” open on .dev." },
+        pro: "Keeps the punchy Artifex sound with a clever double meaning; avoids Artifex Software.",
+        con: "artifix.com is taken."
+      },
+      {
+        name: "Paragon",
+        primary: false,
+        meaning: "Model of excellence, highest standard.",
+        dev: { label: "Taken", cls: "badge-amber" },
+        com: { label: "Taken", cls: "badge-red" },
+        rename: { name: "Paragonal", domain: "paragonal.dev", note: "Real English word ('of the highest standard') â€” open on .dev." },
+        pro: "Real word that keeps all the weight and quality of Paragon.",
+        con: "Original paragon is taken and heavily trademarked."
+      }
+    ];
+
+    const totalSlides = names.length + 2;
+    const pad = (n) => String(n).padStart(2, "0");
+
+    document.getElementById("coverNum").textContent = `01 / ${pad(totalSlides)}`;
+    document.getElementById("overviewNum").textContent = `02 / ${pad(totalSlides)}`;
+    document.getElementById("navCounter").textContent = `01 / ${pad(totalSlides)}`;
+
+    function buyUrl(domain) {
+      return `https://www.namecheap.com/domains/registration/results/?domain=${encodeURIComponent(domain)}`;
+    }
+
+    function renderBadge(domain, status) {
+      if (status.label === "Available") {
+        return `<a class="badge ${status.cls}" href="${buyUrl(domain)}" target="_blank" rel="noopener noreferrer" title="Register ${domain}">Available â†—</a>`;
+      }
+      if (status.label === "For Sale") {
+        const href = `https://www.afternic.com/domain/${encodeURIComponent(domain)}`;
+        return `<a class="badge ${status.cls}" href="${href}" target="_blank" rel="noopener noreferrer" title="View ${domain} listing">For Sale â†—</a>`;
+      }
+      return `<span class="badge ${status.cls}">${status.label}</span>`;
+    }
+
+    document.getElementById("coverPills").innerHTML = names
+      .map((item) => {
+        const label = item.rename ? item.rename.name : item.name;
+        return `<span class="cover-pill${item.primary ? " is-primary" : ""}">${label}</span>`;
+      })
+      .join("");
+
+    document.getElementById("overviewBody").innerHTML = names
+      .map((item) => {
+        const slug = item.name.toLowerCase();
+        const renameCell = item.rename
+          ? `<div style="display:flex; gap:6px; flex-wrap:wrap;">
+              ${item.rename.taken
+                ? `<span class="badge badge-amber">${item.rename.domain} (Taken)</span>`
+                : `<a class="badge badge-green" href="${buyUrl(item.rename.domain)}" target="_blank" rel="noopener noreferrer" title="Register ${item.rename.domain}">${item.rename.domain} â†—</a>`}
+              ${item.rename.extraDomain ? `<a class="badge badge-green" href="${buyUrl(item.rename.extraDomain)}" target="_blank" rel="noopener noreferrer" title="Register ${item.rename.extraDomain}">${item.rename.extraDomain} â†—</a>` : ""}
+              ${item.rename.thirdDomain ? `<a class="badge badge-green" href="${buyUrl(item.rename.thirdDomain)}" target="_blank" rel="noopener noreferrer" title="Register ${item.rename.thirdDomain}">${item.rename.thirdDomain} â†—</a>` : ""}
+            </div>`
+          : `<span style="color:var(--ink-muted); font-size:12.5px;">â€”</span>`;
+        return `
+        <tr>
+          <td class="name-cell">${item.name}</td>
+          <td>${item.meaning}</td>
+          <td>${renderBadge(slug + ".dev", item.dev)}</td>
+          <td>${renderBadge(slug + ".com", item.com)}</td>
+          <td>${renameCell}</td>
+        </tr>`;
+      })
+      .join("");
+
+    document.getElementById("candidateSlides").innerHTML = names
+      .map((item, idx) => {
+        const slug = item.name.toLowerCase();
+        const displayName = item.rename ? item.rename.name : item.name;
+        const baseNote = item.rename && !item.rename.isAltDomain ? `<span class="cand-base-note">from ${item.name}</span>` : "";
+        const renameRow = item.rename
+          ? `<div class="domain-row">
+              <span>${item.rename.domain}</span>
+              ${item.rename.taken
+                ? `<span class="badge badge-amber">Taken</span>`
+                : `<a class="badge badge-green" href="${buyUrl(item.rename.domain)}" target="_blank" rel="noopener noreferrer">Available â†—</a>`}
+            </div>` +
+            (item.rename.extraDomain
+              ? `<div class="domain-row">
+                  <span>${item.rename.extraDomain}</span>
+                  <a class="badge badge-green" href="${buyUrl(item.rename.extraDomain)}" target="_blank" rel="noopener noreferrer">Available â†—</a>
+                </div>`
+              : "") +
+            (item.rename.thirdDomain
+              ? `<div class="domain-row">
+                  <span>${item.rename.thirdDomain}</span>
+                  <a class="badge badge-green" href="${buyUrl(item.rename.thirdDomain)}" target="_blank" rel="noopener noreferrer">Available â†—</a>
+                </div>`
+              : "")
+          : "";
+
+        return `
+      <section class="slide">
+        <div class="candidate-grid">
+          <div class="cand-left">
+            <div>
+              <div class="cand-title-row">
+                <h2 class="cand-wordmark">${displayName}</h2>
+                ${baseNote}
+              </div>
+              <p class="cand-tagline">${item.meaning}${item.rename ? " " + item.rename.note : ""}</p>
+            </div>
+
+            <div class="info-box">
+              <div class="info-box-label">Domains</div>
+              ${renameRow}
+              <div class="domain-row">
+                <span>${slug}.dev</span>
+                ${renderBadge(slug + ".dev", item.dev)}
+              </div>
+              <div class="domain-row">
+                <span>${slug}.com</span>
+                ${renderBadge(slug + ".com", item.com)}
+              </div>
+            </div>
+
+            <div class="info-box">
+              <div class="info-box-label">Notes</div>
+              <ul class="pros-list">
+                <li><strong>Pro:</strong> ${item.pro}</li>
+                <li><strong>Con:</strong> ${item.con}</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="preview-card">
+            <div class="mock-page">
+              <div class="mock-header">
+                <div class="mock-nav">
+                  <span class="mock-pill">Work</span>
+                  <span class="mock-pill">Services</span>
+                  <span class="mock-pill">Delivery</span>
+                  <span class="mock-pill">Team</span>
+                </div>
+                <div class="mock-wordmark">${displayName.toUpperCase()}</div>
+                <div class="mock-cta-sm">Start a project</div>
+              </div>
+
+              <div class="mock-hero-copy">
+                <strong>Software engineering from Kosovo that ships in weeks, not months.</strong>
+                <span class="brand-inline">${displayName}</span> builds production-ready MVPs and dedicated EU-timezone squads â€” transparent pricing, Friday demos, and code you own from commit one.
+              </div>
+
+              <div class="mock-actions-row">
+                <div class="mock-btns">
+                  <span class="mock-btn-primary">Get a proposal â†’</span>
+                  <span class="mock-btn-secondary">How we deliver</span>
+                </div>
+                <div class="mock-metrics">
+                  <span class="mock-chip"><strong>1 wk</strong> first demo</span>
+                  <span class="mock-chip"><strong>6â€“10 wks</strong> MVP</span>
+                  <span class="mock-chip"><strong>100%</strong> EU overlap</span>
+                </div>
+              </div>
+
+              <div class="mock-portal">
+                <img src="assets/hero-portal-bg.jpg" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide-bottom">
+          <span>${pad(idx + 3)} / ${pad(totalSlides)}</span>
+        </div>
+      </section>`;
+      })
+      .join("");
+
+    const allSlides = Array.from(document.querySelectorAll(".slide"));
+    let current = 0;
+    const counterEl = document.getElementById("navCounter");
+
+    function updateCounter(idx) {
+      current = idx;
+      counterEl.textContent = `${pad(current + 1)} / ${pad(allSlides.length)}`;
+    }
+
+    function goTo(idx) {
+      const target = Math.max(0, Math.min(allSlides.length - 1, idx));
+      updateCounter(target);
+      allSlides[target].scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    document.getElementById("prevSlide").addEventListener("click", () => goTo(current - 1));
+    document.getElementById("nextSlide").addEventListener("click", () => goTo(current + 1));
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight" || e.key === "ArrowDown") { e.preventDefault(); goTo(current + 1); }
+      if (e.key === "ArrowLeft" || e.key === "ArrowUp") { e.preventDefault(); goTo(current - 1); }
+    });
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const idx = allSlides.indexOf(entry.target);
+              if (idx !== -1) updateCounter(idx);
+            }
+          });
+        },
+        { threshold: 0.55 }
+      );
+      allSlides.forEach((s) => observer.observe(s));
+    }
+  </script>
+</body>
+</html>

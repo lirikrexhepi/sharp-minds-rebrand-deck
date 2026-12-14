@@ -73,10 +73,22 @@
         display: none !important;
       }
       .slide {
-        max-width: 1440px;
-        height: 900px;
-        min-height: 900px;
-        padding: 56px 68px 40px;
+        width: 1440px !important;
+        max-width: 1440px !important;
+        height: 900px !important;
+        min-height: 900px !important;
+        padding: 52px 68px 38px !important;
+        overflow: hidden !important;
+      }
+      .candidate-grid {
+        grid-template-columns: 390px 1fr !important;
+        gap: 44px !important;
+      }
+      .mock-nav {
+        display: flex !important;
+      }
+      .mock-portal {
+        height: 230px !important;
       }
     }
 
@@ -320,6 +332,19 @@
     }
 
     /* Simple, Clean Website Preview */
+    .preview-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .preview-label {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      letter-spacing: 0.03em;
+    }
+
     .preview-card {
       background: var(--white);
       border-radius: 18px;
@@ -534,6 +559,7 @@
               <th>Name</th>
               <th>Meaning</th>
               <th>.dev</th>
+              <th>.co</th>
               <th>.com</th>
               <th>Open Rename</th>
             </tr>
@@ -565,26 +591,29 @@
         primary: true,
         meaning: "Dev + Deploy — teams that build and ship fast.",
         dev: { label: "Available", cls: "badge-green" },
+        co:  { label: "Available", cls: "badge-green" },
         com: { label: "For Sale", cls: "badge-amber" },
-        rename: { name: "Devploy", domain: "devploy.co", extraDomain: "devploy.io", thirdDomain: "dev-ploy.com", isAltDomain: true, note: "Avoids repeating 'dev' on .dev — .co, .io, .eu, and dev-ploy.com are all open." },
+        rename: { name: "Devploy", domain: "devploy.io", extraDomain: "dev-ploy.com", isAltDomain: true, note: "devploy.co avoids repeating 'dev' — .io and dev-ploy.com are also open." },
         pro: "Simple, catchy, immediately clear what we do; devploy.co & devploy.io are open today.",
-        con: "devploy.com is listed on Afternic."
+        con: "devploy.com is listed on Afternic; first time on a call you may clarify 'deploy with a V'."
       },
       {
         name: "Paragon",
         primary: true,
         meaning: "Model of excellence, highest standard.",
         dev: { label: "Taken", cls: "badge-amber" },
+        co:  { label: "Taken", cls: "badge-amber" },
         com: { label: "Taken", cls: "badge-red" },
-        rename: { name: "Paragonal", domain: "paragonal.dev", note: "Real English word ('of the highest standard') — open on .dev." },
-        pro: "Real word that keeps all the weight and quality of Paragon.",
-        con: "Original paragon is taken and heavily trademarked."
+        rename: { name: "Paragonal", domain: "paragonal.dev", extraDomain: "paragonal.co", note: "Real English word ('of the highest standard') — open on .dev and .co." },
+        pro: "Real word that keeps the weight and quality of Paragon without colliding with Paragon's trademarks.",
+        con: "9 letters (3 syllables) and paragonal.com is taken."
       },
       {
         name: "Parser",
         primary: true,
         meaning: "Software term — turning messy input into clean structure.",
         dev: { label: "Available", cls: "badge-green" },
+        co:  { label: "Taken", cls: "badge-red" },
         com: { label: "Taken", cls: "badge-red" },
         rename: null,
         pro: "Real 6-letter word, super clean and easy to remember.",
@@ -595,19 +624,21 @@
         primary: true,
         meaning: "Horizontal beam that carries the weight above a span.",
         dev: { label: "Taken", cls: "badge-amber" },
+        co:  { label: "Available", cls: "badge-green" },
         com: { label: "Taken", cls: "badge-amber" },
-        rename: { name: "Lintell", domain: "lintell.dev", note: "Extra L (like Pupill) — same sound, .dev is free." },
-        pro: "Strong architectural metaphor; lintell.dev is open today.",
-        con: "Original lintel.dev is taken; double L needs a quick mention when spelling."
+        rename: { name: "Lintell", domain: "lintell.dev", extraDomain: "lintell.co", note: "lintel.co is open as-is, and Lintell (extra L, like Pupill) is open on .dev and .co." },
+        pro: "Strong architectural metaphor; both lintel.co and lintell.dev are available today.",
+        con: "With Lintell, you occasionally mention the double L when spelling out emails."
       },
       {
         name: "Kodewise",
         primary: true,
         meaning: "Code + Wise — smart engineering.",
         dev: { label: "Available", cls: "badge-green" },
+        co:  { label: "Available", cls: "badge-green" },
         com: { label: "Taken", cls: "badge-red" },
         rename: null,
-        pro: "Clear meaning, .dev is available.",
+        pro: "Clear meaning; both kodewise.dev and kodewise.co are available.",
         con: "Have to say 'Codewise with a K' on calls; codewise.com is taken."
       },
       {
@@ -615,40 +646,44 @@
         primary: false,
         meaning: "Double meaning: Takt (steady rhythm) + sounds like Tactile (real, hands-on software).",
         dev: { label: "Available", cls: "badge-green" },
+        co:  { label: "Available", cls: "badge-green" },
         com: { label: "Taken", cls: "badge-amber" },
         rename: null,
-        pro: "6 letters, clever double meaning, sounds natural in EU and US.",
-        con: ".com is taken."
+        pro: "6 letters, clever double meaning, open on both .dev and .co.",
+        con: "taktal.com is taken."
       },
       {
         name: "Precept",
         primary: false,
         meaning: "A guiding rule or principle.",
         dev: { label: "Taken", cls: "badge-amber" },
+        co:  { label: "Taken", cls: "badge-amber" },
         com: { label: "Taken", cls: "badge-amber" },
-        rename: { name: "Preceptal", domain: "preceptal.dev", extraDomain: "preceptal.com", note: "Both preceptal.com and preceptal.dev are open right now." },
-        pro: "Screams quality and discipline; both .com and .dev are available today.",
-        con: "9 letters — slightly longer than 6-letter picks like Taktal."
+        rename: { name: "Preceptal", domain: "preceptal.dev", extraDomain: "preceptal.com", thirdDomain: "preceptal.co", note: "All three — .dev, .com, and .co — are open right now." },
+        pro: "Screams quality and discipline; .com, .dev, and .co are all available today.",
+        con: "9 letters — slightly longer than 6-letter picks."
       },
       {
         name: "Norm",
         primary: false,
         meaning: "The standard, the baseline.",
         dev: { label: "Taken", cls: "badge-amber" },
+        co:  { label: "Taken", cls: "badge-amber" },
         com: { label: "Taken", cls: "badge-red" },
-        rename: { name: "Norme", domain: "norme.dev", note: "French for 'standard' (norma.dev is also taken)." },
+        rename: { name: "Norme", domain: "norme.dev", extraDomain: "norme.co", note: "French for 'standard' — open on both .dev and .co." },
         pro: "Short, clean 5-letter European rename that keeps the exact meaning.",
-        con: "Both norm.dev and norma.dev are taken."
+        con: "Silent trailing 'e' can need a quick clarification on English phone calls."
       },
       {
         name: "Artifex",
         primary: false,
         meaning: "Latin for master craftsman / builder.",
         dev: { label: "Taken", cls: "badge-red" },
+        co:  { label: "Taken", cls: "badge-red" },
         com: { label: "Taken", cls: "badge-red" },
         rename: { name: "Artifix", domain: "artifix.dev", note: "Sharp twist on Artifex + Fix (building and solving) — open on .dev." },
         pro: "Keeps the punchy Artifex sound with a clever double meaning; avoids Artifex Software.",
-        con: "artifix.com is taken."
+        con: "artifix.com and artifix.co are taken."
       }
     ];
 
@@ -698,6 +733,7 @@
           <td class="name-cell">${item.name}</td>
           <td>${item.meaning}</td>
           <td>${renderBadge(slug + ".dev", item.dev)}</td>
+          <td>${renderBadge(slug + ".co", item.co)}</td>
           <td>${renderBadge(slug + ".com", item.com)}</td>
           <td>${renameCell}</td>
         </tr>`;
@@ -750,6 +786,10 @@
                 ${renderBadge(slug + ".dev", item.dev)}
               </div>
               <div class="domain-row">
+                <span>${slug}.co</span>
+                ${renderBadge(slug + ".co", item.co)}
+              </div>
+              <div class="domain-row">
                 <span>${slug}.com</span>
                 ${renderBadge(slug + ".com", item.com)}
               </div>
@@ -764,8 +804,10 @@
             </div>
           </div>
 
-          <div class="preview-card">
-            <div class="mock-page">
+          <div class="preview-wrap">
+            <div class="preview-label">How ${displayName} would look on the website</div>
+            <div class="preview-card">
+              <div class="mock-page">
               <div class="mock-header">
                 <div class="mock-nav">
                   <span class="mock-pill">Work</span>
@@ -797,6 +839,7 @@
               <div class="mock-portal">
                 <img src="assets/hero-portal-bg.jpg" alt="" />
               </div>
+            </div>
             </div>
           </div>
         </div>
